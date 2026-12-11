@@ -1,0 +1,17 @@
+{
+  "name": "letsgogo-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local MCP client for the opt-in Player + AI mode of Let's GoGo",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "bin": {
+    "letsgogo-mcp": "./bin/letsgogo-mcp.mjs"
+  }
+}

@@ -1,0 +1,1 @@
+This kit contains the standalone Let's GoGo P2 MCP adapter, a player skill and tests. No game executable, game assets, private session configuration, AI model or voice is distributed here. This notice does not grant rights to the game or third-party marks. The adapter uses only Node.js built-ins; Node.js is installed separately.
